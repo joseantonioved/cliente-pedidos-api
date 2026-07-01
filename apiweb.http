@@ -1,0 +1,6 @@
+@apiweb_HostAddress = http://localhost:5218
+
+GET {{apiweb_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
