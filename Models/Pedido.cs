@@ -9,6 +9,6 @@
         public decimal Total { get; set; }
 
         public Cliente Cliente {  get; set; }
-        public ICollection<DetallesPedido> DetallesPedidos { get; set; }
+        public ICollection<DetallePedido> DetallesPedidos { get; set; } = new List<DetallePedido>();
     }
 }

@@ -1,6 +1,6 @@
 ﻿namespace apiweb.Models
 {
-    public class DetallesPedido
+    public class DetallePedido
     {
         public int Id { get; set; }
         public int PedidoId { get; set; }

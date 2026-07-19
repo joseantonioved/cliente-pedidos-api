@@ -12,6 +12,6 @@
         public bool Activo { get; set; }
         
         public Categoria Categoria { get; set; }
-        public ICollection<DetallesPedido> DetallesPedido { get; set; }
+        public ICollection<DetallePedido> DetallesPedido { get; set; }
     }
 }

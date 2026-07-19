@@ -23,11 +23,14 @@ namespace apiweb.Controllers
                 OrderByDescending(p => p.Stock).ToList(); 
 
             var productosMostrar = productos.Select(p => new ProductoDto 
-            { Nombre = p.Nombre,
-              Descripcion = p.Descripcion,
-              Precio = p.Precio,
-              Stock = p.Stock, }).
-              ToList(); 
+            { 
+                Nombre = p.Nombre,
+                Descripcion = p.Descripcion,
+                Precio = p.Precio,
+                Stock = p.Stock, 
+            }).ToList(); 
+
+            
             
             return Ok(productosMostrar);
         }
