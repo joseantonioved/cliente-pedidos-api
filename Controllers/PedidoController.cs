@@ -220,7 +220,7 @@ namespace apiweb.Controllers
 
             if (clientesCantidadPedidos.Count() == 0)
             {
-                return BadRequest("No existen clientes con pedidos");
+                return BadRequest("No existen clientes con pedidos.");
             }
 
                 return Ok(clientesCantidadPedidos);  
